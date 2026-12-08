@@ -4,7 +4,7 @@
 『IdentityV 第五人格』の背景推理をもとにした、非公式のファンメイド（二次創作）ホラーゲームです。
 ブラウザでそのまま遊べます。
 
-▶ **プレイはこちら**：https://（ユーザー名）.github.io/（リポジトリ名）/
+▶ **プレイはこちら**：https://berryberrywo.github.io/notes-from-the-lake/
 
 ---
 
